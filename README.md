@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Development has moved to [sageox/tahoma](https://github.com/sageox/tahoma).
+> This repository is archived. Please open new issues and pull requests in Tahoma.
+
 <div align="center">
 
 # SageOx Agent Toolkit
