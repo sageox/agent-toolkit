@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Development has moved to [sageox/tahoma](https://github.com/sageox/tahoma).
+  This repository is archived.
+
 ### Added
 
 - `run.work` and the chart's `work: true`: a scheduled job may split into a work phase
