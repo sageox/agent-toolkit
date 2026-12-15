@@ -24,7 +24,7 @@ jobs:
           version: 10.25.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # The Node that deploy/docker/Dockerfile ships. A bare `22` takes whichever 22.x the
           # runner has cached, which can trail a security release.
